@@ -90,15 +90,6 @@ ringguard-gnn/
   .vscode/              workspace configuration
 ```
 
-## Troubleshooting
-
-- `uv` or `npm` not found: install the prerequisites and reopen VS Code.
-- API responds 503: run `uv run ringguard prepare`, then restart API.
-- Root returns 404: build frontend (`cd frontend; npm install; npm run build`) and restart API; or use Vite development mode.
-- Port occupied: stop the conflicting process, or use another API port and change Vite proxy/CORS if needed.
-- After retraining, restart the API (artifacts are cached in memory). Back up analyst notes before replacing the workspace: reviews refer to generated transaction IDs and do not automatically migrate between dataset versions.
-- `ExecutionPolicy` error: use the scoped PowerShell invocation in Quick start. Do not change system-wide policy.
-- Optional analytics install or MLflow fails: omit `-Analytics` for the core path; see setup.
 
 ## GitHub and author
 
