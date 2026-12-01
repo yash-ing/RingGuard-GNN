@@ -1,0 +1,34 @@
+Metadata-Version: 2.4
+Name: ringguard-gnn
+Version: 0.1.0
+Summary: Temporal graph risk research and investigation workbench
+Requires-Python: <3.14,>=3.11
+License-File: LICENSE
+Requires-Dist: numpy<3,>=1.26
+Requires-Dist: pandas<3,>=2.2
+Requires-Dist: scikit-learn<2,>=1.5
+Requires-Dist: lightgbm<5,>=4.5
+Requires-Dist: torch<3,>=2.4
+Requires-Dist: networkx<4,>=3.3
+Requires-Dist: fastapi<1,>=0.115
+Requires-Dist: uvicorn<1,>=0.30
+Requires-Dist: pydantic<3,>=2.8
+Requires-Dist: joblib<2,>=1.4
+Requires-Dist: matplotlib<4,>=3.8
+Requires-Dist: sqlalchemy<3,>=2.0
+Requires-Dist: prometheus-client<1,>=0.20
+Provides-Extra: analytics
+Requires-Dist: polars<2,>=1.0; extra == "analytics"
+Requires-Dist: duckdb<2,>=1.1; extra == "analytics"
+Requires-Dist: pyarrow<24,>=17; extra == "analytics"
+Requires-Dist: torch-geometric<3,>=2.6; extra == "analytics"
+Requires-Dist: mlflow<4,>=2.17; extra == "analytics"
+Requires-Dist: optuna<5,>=4; extra == "analytics"
+Requires-Dist: psycopg[binary]<4,>=3.2; extra == "analytics"
+Provides-Extra: dev
+Requires-Dist: pytest<10,>=8; extra == "dev"
+Requires-Dist: httpx<1,>=0.27; extra == "dev"
+Requires-Dist: ruff<1,>=0.9; extra == "dev"
+Requires-Dist: pyright<2,>=1.1.390; extra == "dev"
+Requires-Dist: pre-commit<5,>=4; extra == "dev"
+Dynamic: license-file
